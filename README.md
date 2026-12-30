@@ -14,7 +14,7 @@ Here on GitHub, I share:
 ## Tech Stack
 
 Currently focusing on backend development with:
-- C# and .NET
+- C# and ASP.NET
 
 I’m also comfortable working with:
 
