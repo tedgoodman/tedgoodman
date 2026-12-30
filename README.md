@@ -13,7 +13,7 @@ Here on GitHub, I share:
 
 ---
 
-### Tech Stack
+## Tech Stack
 
 Currently focusing on backend development with:
 - C# and .NET
