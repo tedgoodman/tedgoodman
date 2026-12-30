@@ -1,6 +1,6 @@
 # Hi, I'm Abdelrahman Mustafa 👋
 
-Backend-focused software engineering student based in Cairo, Egypt.
+Junior backend-focused software engineer based in Cairo, Egypt.
 
 I've been fascinated by computer science and understanding how systems work since I was young. Grinding to become a software engineer with strong fundamentals and broad technical knowledge, not just a stack-specific developer.
 
