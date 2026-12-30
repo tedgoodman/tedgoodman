@@ -11,8 +11,6 @@ Here on GitHub, I share:
 * Labs and learning resources
 * Backend development practice
 
----
-
 ## Tech Stack
 
 Currently focusing on backend development with:
