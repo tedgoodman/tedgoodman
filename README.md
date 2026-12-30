@@ -2,7 +2,7 @@
 
 Backend-focused software engineering student based in Cairo, Egypt.
 
-I've been fascinated by computer science and understanding how systems work since I was young. My goal is to become a software engineer with strong fundamentals and broad technical knowledge, not just a stack-specific developer.
+I've been fascinated by computer science and understanding how systems work since I was young. Grinding to become a software engineer with strong fundamentals and broad technical knowledge, not just a stack-specific developer.
 
 Here on GitHub, I share:
 
@@ -13,40 +13,18 @@ Here on GitHub, I share:
 
 ---
 
-## Tech Stack
+### Tech Stack
 
 Currently focusing on backend development with:
-
-<p align="center">
-  <img src="assets/current-stack-php-laravel-mysql.png" width="60%">
-</p>
+- C# and .NET
 
 I’m also comfortable working with:
 
 - C/C++
-- Python
+- TypeScript
 
-In the future, I plan to explore:
+In the future, I plan to explore the foundations of:
 
-* Embedded Systems
+* Embedded Systems and IoT
 * Cybersecurity
-* Infrastructure & DevOps
-* Low-level computing concepts
-
----
-
-## Creative Background
-
-Before focusing mainly on software engineering, I spent a lot of time working with graphic design, UI/UX, and video editing. I’ve worked on several creative projects and currently freelance as a video editor for social media content.
-
-Tools I can work with comfortably:
-
-<p align="center">
-  <img src="assets/graphic-design-suite.png" width="60%">
-</p>
-
----
-
-## Current Goal
-
-Building strong engineering fundamentals while continuously documenting my learning journey and projects publicly on GitHub.
+* Systems Programming
